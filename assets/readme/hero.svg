@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460" role="img">
+  <title>Health Reminder</title>
+  <desc>一条慢慢涨满的弧线，到点就提醒你离开屏幕。</desc>
+  <rect width="1200" height="460" rx="28" fill="#f4f7f2"/>
+  <g transform="translate(760,110)">
+      <circle cx="160" cy="120" r="92" fill="none" stroke="#d5e2d4" stroke-width="16"/>
+      <path d="M80 150 A92 92 0 0 1 200 70" fill="none" stroke="#1f7a4d" stroke-width="16" stroke-linecap="round"/>
+      <circle cx="200" cy="70" r="12" fill="#e07a5f"/>
+    </g>
+  <text x="72" y="168" fill="#1d3b2a" font-family="ui-sans-serif, system-ui, sans-serif" font-size="52" font-weight="700">眼睛该歇了</text>
+  <text x="72" y="230" fill="#4d6b58" font-family="ui-sans-serif, system-ui, sans-serif" font-size="26">屏幕亮着的时间攒够，就提醒你停一下。</text>
+  <rect x="72" y="268" width="84" height="8" rx="4" fill="#e07a5f"/>
+</svg>
